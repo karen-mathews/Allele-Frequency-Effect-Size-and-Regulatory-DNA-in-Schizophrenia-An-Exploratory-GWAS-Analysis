@@ -1,0 +1,1 @@
+# Allele-Frequency-Effect-Size-and-Regulatory-DNA-in-Schizophrenia-An-Exploratory-GWAS-Analysis
