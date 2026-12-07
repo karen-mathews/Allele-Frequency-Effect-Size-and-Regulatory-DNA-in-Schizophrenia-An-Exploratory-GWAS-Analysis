@@ -9,8 +9,8 @@ This project integrates schizophrenia GWAS summary statistics from the Psychiatr
 
 The analysis focuses on two regulatory features:
 
-- DNase-seq — chromatin accessibility.
-- H3K27ac — histone modification associated with active promoters and enhancers.
+- DNase-seq - chromatin accessibility.
+- H3K27ac - histone modification associated with active promoters and enhancers.
 
 Rather than performing a new GWAS, this project investigates the potential regulatory significance of previously identified schizophrenia-associated genetic variants.
 
@@ -275,10 +275,6 @@ The mean absolute BETA of lower-frequency variants was approximately 2.45 times 
 
 **Figure 1 — Minor Allele Frequency vs. Absolute Effect Size**
 
-![MAF vs Effect Size](figures/maf_vs_effect_size.png)
-
-Interpretation:
-
 Lower-frequency significant variants generally exhibit larger estimated effects. However, this pattern may partly reflect the statistical power required for lower-frequency variants to reach genome-wide significance.
 
 ### 2. Regulatory Overlap
@@ -289,10 +285,6 @@ Lower-frequency significant variants generally exhibit larger estimated effects.
 | H3K27ac | 3 (11.11%) | 4 (7.14%) | 0.6771 |
 
 **Figure 2 — Regulatory Overlap Across Frequency Groups**
-
-![Regulatory Overlap](figures/regulatory_overlap.png)
-
-Interpretation:
 
 Lower-frequency variants showed higher observed overlap percentages for both regulatory annotations.
 
@@ -310,10 +302,6 @@ The results suggest a descriptive difference in regulatory overlap, but the avai
 | H3K27ac | Common | 1.67× | 0.2277 |
 
 **Figure 3 — Observed vs. Expected Regulatory Enrichment**
-
-![Regulatory Enrichment](figures/regulatory_enrichment.png)
-
-Interpretation:
 
 - Lower-frequency variants showed a 6.67-fold observed enrichment in DNase-accessible chromatin relative to the random background.
 - Lower-frequency variants showed a 2.80-fold observed enrichment in H3K27ac-associated regions.
@@ -396,8 +384,6 @@ Future extensions include:
 ---
 
 ## Repository Structure
-
-Recommended organization:
 
     schizophrenia_GWAS/
     ├── data/
