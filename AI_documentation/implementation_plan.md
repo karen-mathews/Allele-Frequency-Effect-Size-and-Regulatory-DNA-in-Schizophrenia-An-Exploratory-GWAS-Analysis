@@ -1,7 +1,5 @@
 # AI-Assisted Implementation Plan
 
-*Finalized after execution of the analysis workflow*
-
 ## 1. AI Assistance
 
 I used AI assistance throughout the development of this project, particularly for drafting and refining analysis scripts, organizing the GitHub repository, establishing file paths, troubleshooting code, reviewing computational outputs, and preparing documentation.
