@@ -386,8 +386,6 @@ Future extensions include:
 ## Repository Structure
 
     schizophrenia_GWAS/
-    ├── data/
-    │   └── ENCODE/
     ├── scripts/
     │   ├── plot_maf_beta.R
     │   ├── plot_overlap.R
