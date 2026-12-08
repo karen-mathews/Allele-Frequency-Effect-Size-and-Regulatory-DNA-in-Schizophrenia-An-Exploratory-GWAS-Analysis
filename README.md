@@ -1,5 +1,4 @@
 # Allele-Frequency-Effect-Size-and-Regulatory-DNA-in-Schizophrenia-An-Exploratory-GWAS-Analysis
-# Regulatory Enrichment of Schizophrenia-Associated Genetic Variants Using GWAS and ENCODE Epigenomic Data
 
 ## Project Overview
 
