@@ -1,4 +1,5 @@
-base <- path.expand("~/schizophrenia_GWAS")
+script_path <- normalizePath(sub("--file=", "", commandArgs(trailingOnly = FALSE)[grep("--file=", commandArgs(trailingOnly = FALSE))]))
+base <- dirname(dirname(script_path))
 
 bg <- read.delim(file.path(base, "results/random_background.tsv"))
 

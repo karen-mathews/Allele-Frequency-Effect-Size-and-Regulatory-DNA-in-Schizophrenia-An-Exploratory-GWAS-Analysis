@@ -1,7 +1,7 @@
-# BIOM 5350 - Figure 3
+script_path <- normalizePath(sub("--file=", "", commandArgs(trailingOnly = FALSE)[grep("--file=", commandArgs(trailingOnly = FALSE))]))
+base <- dirname(dirname(script_path))
 # Schizophrenia GWAS: Observed vs Expected Regulatory Overlap
 
-base <- path.expand("~/schizophrenia_GWAS")
 
 # Read actual background enrichment results
 d <- read.csv(

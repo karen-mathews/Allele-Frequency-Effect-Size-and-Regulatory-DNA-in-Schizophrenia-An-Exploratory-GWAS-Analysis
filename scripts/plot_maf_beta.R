@@ -1,8 +1,11 @@
+script_path <- normalizePath(sub("--file=", "", commandArgs(trailingOnly = FALSE)[grep("--file=", commandArgs(trailingOnly = FALSE))]))
+base <- dirname(dirname(script_path))
+
 # BIOM 5350: MAF versus absolute effect size
 # Data: PGC 2022 schizophrenia GWAS
 
 d <- read.table(
-  "~/schizophrenia_GWAS/results/significant_with_maf.tsv",
+  file.path(base, "results/significant_with_maf.tsv"),
   header=TRUE,
   sep="\t",
   stringsAsFactors=FALSE
@@ -13,7 +16,7 @@ d$GROUP <- ifelse(d$MAF < 0.05,
                   "Common (MAF >= 5%)")
 
 png(
-  "~/schizophrenia_GWAS/figures/maf_vs_effect_size.png",
+  file.path(base, "figures/maf_vs_effect_size.png"),
   width=1200, height=800, res=150
 )
 

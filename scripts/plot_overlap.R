@@ -1,3 +1,6 @@
+script_path <- normalizePath(sub("--file=", "", commandArgs(trailingOnly = FALSE)[grep("--file=", commandArgs(trailingOnly = FALSE))]))
+base <- dirname(dirname(script_path))
+
 # BIOM 5350: Schizophrenia GWAS regulatory overlap
 # Exploratory comparison of representative SNPs
 
@@ -12,12 +15,12 @@ results$Percent <- 100 * results$Overlap / results$Total
 
 write.csv(
   results,
-  "~/schizophrenia_GWAS/results/regulatory_overlap_summary.csv",
+  file.path(base, "results/regulatory_overlap_summary.csv"),
   row.names=FALSE
 )
 
 png(
-  "~/schizophrenia_GWAS/figures/regulatory_overlap.png",
+  file.path(base, "figures/regulatory_overlap.png"),
   width=1200, height=800, res=150
 )
 

@@ -1,11 +1,12 @@
 #!/bin/bash
 set -euo pipefail
 
-BASE="$HOME/schizophrenia_GWAS"
+BASE="$(cd "$(dirname "$0")/.." && pwd)"
+
 INPUT="$BASE/results/window_representatives.bed"
-GENOME="$BASE/data/ENCODE/hg19.chrom.sizes"
-DNASE="$BASE/data/ENCODE/DNase_SKNSH_hg19.bed"
-H3="$BASE/data/ENCODE/H3K27ac_SKNSH_hg19.bed"
+GENOME="$HOME/P00_Final_Project_Data/schizophrenia_GWAS/data/ENCODE/hg19.chrom.sizes"
+DNASE="$HOME/P00_Final_Project_Data/schizophrenia_GWAS/data/ENCODE/DNase_SKNSH_hg19.bed"
+H3="$HOME/P00_Final_Project_Data/schizophrenia_GWAS/data/ENCODE/H3K27ac_SKNSH_hg19.bed"
 OUTPUT="$BASE/results/random_background.tsv"
 
 printf "replicate\tannotation\tgroup\toverlaps\ttotal\n" > "$OUTPUT"
