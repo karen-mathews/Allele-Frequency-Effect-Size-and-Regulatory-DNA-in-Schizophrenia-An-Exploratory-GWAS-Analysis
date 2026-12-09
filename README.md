@@ -453,12 +453,13 @@ These input files must be present at the specified locations before running the 
 
 ### Software requirements
 
-- Linux-based environment
-- Bash
-- BEDTools
-- R
-
-The workflow was tested with BEDTools v2.31.1.
+- Linux-based environment (x86_64 architecture)
+- GNU Bash (version 5.3.9)
+- GNU Awk (gawk) (version 5.3.2)
+- GNU Wget (version 1.25.0)
+- gzip (version 1.14)
+- BEDTools (version 2.31.1)
+- R (version 4.5.2)
 
 ### Execution order
 
